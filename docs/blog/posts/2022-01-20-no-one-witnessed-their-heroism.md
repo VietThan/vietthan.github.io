@@ -34,7 +34,7 @@ The remnants of nineteenth lasted seventeen minutes from the times the gates clo
 
 ---
 
-<!--break-->
+<!-- more -->
 
 
 And more from 40k:

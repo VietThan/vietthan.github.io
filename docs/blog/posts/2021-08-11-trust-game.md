@@ -9,6 +9,8 @@ categories: [quotes]
 
 You can learn a lot from games, especially educational games. Luckilly for us, we have Nicky Case to thanks for her [trust game](https://ncase.me/trust/) to teach us how trust works in society. And who usually wins.
 
+<!-- more -->
+
 The 3 general rules as stated in the conclusion are:
 
 > 1. REPEAT INTERACTIONS: Trust keeps a relationship going, but you need the knowledge of possible future repeat interactions before trust can evolve.

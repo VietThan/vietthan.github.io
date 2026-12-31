@@ -7,7 +7,7 @@ categories: [tech, career]
 
 A month ago, Dropbox [released](https://dropbox.tech/infrastructure/sharing-our-engineering-career-framework-with-the-world) their career framework ("how do we determine you get promoted/raise?"). 
 
-<!--break-->
+<!-- more -->
 
 You can read it [here](https://dropbox.github.io/dbx-career-framework/).
 

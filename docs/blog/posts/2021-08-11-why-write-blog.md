@@ -7,6 +7,6 @@ categories: [thoughts]
 
 Steve Yegge already [say this](https://sites.google.com/site/steveyegge2/you-should-write-blogs) better than I do.
 
-<!--break-->
+<!-- more -->
 
 Also, looks like google site is where old blogs migrate and archived

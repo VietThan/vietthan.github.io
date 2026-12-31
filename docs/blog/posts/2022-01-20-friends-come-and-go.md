@@ -8,7 +8,7 @@ categories: [quotes]
 >"Friends come and go, but a good enemy stays with you forever."
 - Hagar the Horrible
 
-<!--break-->
+<!-- more -->
 
 And more:
 

@@ -10,7 +10,7 @@ categories: [quotes]
 
 - [/u/JakalDX](https://old.reddit.com/r/calvinandhobbes/comments/s8aahh/deep_thoughts/htfc6ds/)
 
-<!--break-->
+<!-- more -->
 
 And:
 

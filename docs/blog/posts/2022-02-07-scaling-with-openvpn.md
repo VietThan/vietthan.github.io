@@ -7,7 +7,7 @@ categories: [tech]
 
 You know your company is growing if your openvpn `--max-client` limit [suddenly needs to be made bigger than the default 1024](https://forums.openvpn.net/viewtopic.php?t=7188) or else the OpenVPN server suddenly dies and everyone thought it's a firewall issue.
 
-<!--break-->
+<!-- more -->
 
 It started around 2PM, our resident SysAdmin-Extraodinaire Dave, was sitting in the seat next to me when he suddenly says out loud "I can't connect to any jbrains". Ray who sits opposite me reached for his keyboard, typed a few things, and confirm "huh, I can't connect to any either".  Hearing that, the other support engineers started doing the same thing, verifying that they too can't connect to any jbrains. 
 

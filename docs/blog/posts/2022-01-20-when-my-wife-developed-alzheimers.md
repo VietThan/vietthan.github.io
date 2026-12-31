@@ -9,6 +9,6 @@ categories: [emotional]
 
 A disabled man's wife got Alzheimer's. And the beautiful story they share.
 
-<!--break-->
+<!-- more -->
 
 I think I'm smitten right now as well.

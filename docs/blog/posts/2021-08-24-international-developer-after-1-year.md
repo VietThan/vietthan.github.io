@@ -7,7 +7,7 @@ categories: [personal, society]
 
 The path for a foreign worker that came to the US through university is very straightforward if they want to live a life here afterwards. My assumption here is that you're not rich, that you don't have family that is already a permanent citizen (green card) that can pull you over, you're not marrying a US citizen, and you're not eligible for like asylum/diversity visa. Oh and you're not super-talented and wins awards, and got papers, or save the pope's life etc. etc.
 
-<!--break-->
+<!-- more -->
 
 First, it's imperative that you get a STEM degree. Why? well you'll find out later. But do well in university because you'll need to get a job right after you graduate. In fact, you have a time limit of 60 days from when you graduate or else after that you're "illegal". The fee to get this post-graduation student-worker status is $400 for 1 year. Oh, you want to improve your chances with internships? make sure it doesn't add up to 12-months of full-time, or else it counts against your 1 year limit.
 

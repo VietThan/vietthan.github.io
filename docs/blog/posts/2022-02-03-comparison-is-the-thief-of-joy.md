@@ -7,7 +7,7 @@ categories: [quotes]
 
 [some words by /u/Oberon_Swanson](https://www.reddit.com/r/selfimprovement/comments/6f9umn/i_know_the_saying_comparison_is_the_thief_of_joy/digtqag)
 
-<!--break-->
+<!-- more -->
 
 > First off is the quote "You are comparing your behind-the-scenes to everyone else's highlight reel." People bring up this quote a lot in regards to social media, but it actually applies to every interaction you have ever had with anyone else in your entire life.
 >

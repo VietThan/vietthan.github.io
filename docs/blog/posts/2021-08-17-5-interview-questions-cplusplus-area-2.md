@@ -4,7 +4,7 @@ title: "5 interview questions: C++, Area 2"
 date: 2021-08-17 22:38:55
 categories: [tech, interview]
 ---
-<!--break-->
+<!-- more -->
 ### Area Number Two: Object-Oriented Programming
 
 > We shouldn't hire SDEs (arguably excepting college hires) who aren't at least somewhat proficient with OOP. I'm not claiming that OOP is good or bad; I'm just saying you have to know it, just like you have to know the things you can and can't do at an airport security checkpoint.

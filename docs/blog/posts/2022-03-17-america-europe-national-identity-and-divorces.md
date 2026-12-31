@@ -6,7 +6,7 @@ categories: [quotes]
 ---
 
 > There is no “America”, and anyone who tells you there is hasn’t travelled enough. 
-><!--break-->
+><!-- more -->
 >“American” includes everyone from Eskimos who speak in their native tongue and eat whales and have never seen a two story building to NYC Wall Street billionaires. It is everyone from people living in some of the most rural areas on earth to people living in some of the most densely populated areas on earth. We do not have a common religion and increasingly do not even have a common language (or even expectations of if we should have those things!). Our internal legal structure is de facto vague enough that it led to a massive civil war…that didn’t answer the fundamental problems that led to it. Where does a state’s right end and the federal government’s rights begin? As of 2022 we do not know.
 >
 > At this point, there’s like 5 Americas at minimum. They very seldom have anything to do with one another, even when acting in good faith. Should food be expensive? In a place like South Dakota, where “food” is made, that question reads like, “should farmers deserve good pay for their hard work”, in places like LA/NYC/DC, that question reads like, “why is everyone trying to bleed me dry financially”. And they are both correct.

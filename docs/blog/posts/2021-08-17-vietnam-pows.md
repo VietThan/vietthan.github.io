@@ -7,7 +7,7 @@ categories: [society, history, controversial]
 
 > How were South Vietnamese, in general, treated by North Vietnam ?
 >
-> <!--break-->
+> <!-- more -->
 >
 > They were treated so terribly that to this very day many pre-75 South Vietnamese (those who had moved to South Vietnam before 1975 to flee the North Vietnamese with some working for the government) hate North Vietnamese with a passion and for good reason: they were treated very harshly.
 >

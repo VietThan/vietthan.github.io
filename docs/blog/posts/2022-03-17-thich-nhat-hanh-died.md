@@ -8,7 +8,7 @@ categories: [quotes]
 
 > To live, we must die every instant. We must perish again and again in the storms that make life possible.
 
-<!--break-->
+<!-- more -->
 
 
 not sure if [this](https://www.themarginalian.org/2022/01/23/thich-nhat-hanh-fragrant-palm-leaves/) is exceptional writing, but it got a lot of quotes (so like mine), and temporally relevant.

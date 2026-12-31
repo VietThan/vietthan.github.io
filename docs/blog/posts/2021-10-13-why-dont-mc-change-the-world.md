@@ -21,7 +21,7 @@ categories: [society, quotes]
 >
 >"I don't know. Reform, improve, innovate, and improve? Just like some knights' poems said, a knight with broad horizons obtained his own fiefdom, enacted a new policy to sweep away all of his lingering problems, accumulate land troops and food, and finally become a developed and advanced country. He swept through the world and created history?"
 >
-><!--break-->
+><!-- more -->
 >Thales smiled.
 >
 >"Reform, improve, innovate, improve."

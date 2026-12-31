@@ -13,7 +13,7 @@ It's better if you read the [thread](https://old.reddit.com/r/TheMotte/comments/
 and the rebuttal:
 
 >This is a fatal error, and anything which flows from it can be immediately discarded as unsupported.
-><!--break-->
+><!-- more -->
 >
 >Let's consider chimps and humans, two species separated by ~5 million years of evolution, and which everyone would agree are genetically distinct in many, many ways. They are immediately distinguishable on both genetic and phenotypic examination, and on would be hard pressed to mistake one for the other.
 >

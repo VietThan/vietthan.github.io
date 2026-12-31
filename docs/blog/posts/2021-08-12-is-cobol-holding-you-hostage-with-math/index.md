@@ -18,7 +18,7 @@ When we talk about COBOL the first question on everyone’s mind is always *Why 
 
 _**Why?**_
 
-<!--break-->
+<!-- more -->
 
 The traditional answer is deeply cynical. Organizations are lazy, incompetent, stupid. They are cheap: unwilling to invest the money needed upfront to rewrite the whole system in something modern. Overall we assume that the reason so much of civil society runs on COBOL is a combination of inertia and shortsightedness. And certainly there is a little truth there. Rewriting a mass of spaghetti code is no small task. It is expensive. It is difficult. And if the existing software seems to be working fine there might be little incentive to invest in the project.
 
@@ -33,11 +33,17 @@ I took a little break from writing about COBOL to write about [the ways computer
 If you were designing your own binary computer you might start off by just sticking with a base 2 representation. Bits left of the point represent 1,2,4,8… and bits right of the point represent 1/2, 1/4, 1/8…
 
 
-{% include centerImage.html url="/assets/CobolMath/1.png" desc="2.75 in binary" title="2.75 in binary" alt="fraction is hard" %}
+<figure markdown="span">
+  ![fraction is hard](1.png "2.75 in binary")
+  <figcaption>2.75 in binary</figcaption>
+</figure>
 
 The problem is figuring out how to store the decimal point — or actually I should say the _binary point_ because this is base two after all. This topic is not obscure, so you might realize that I’m referring to _**floating point**_ -vs- _**fixed point**_. In floating point the binary point can be placed anywhere (it can float) [with its exact location stored as an exponent](https://en.wikipedia.org/wiki/Single-precision_floating-point_format). Floating the point gives you a wider range of numbers you can store. You can move the decimal point all the way to the back of the number and devote all the bits to integer values representing very large numbers, or you could move it all the way to the front and represent very small numbers. But you sacrifice precision in exchange. Take another look at the binary representation of 2.75 above. Going from four to eight is a much longer jump than going from one-fourth to one-eight. It might be easier to visualize if we wrote it out like this:
 
-{% include centerImage.html url="/assets/CobolMath/2.png" desc="Don’t measure the gaps, I just eyeballed this to demonstrate the concept." title="visually spaced binary representation" alt="visually spaced binary representation down to 1/8" %}
+<figure markdown="span">
+  ![visually spaced binary representation down to 1/8](2.png "visually spaced binary representation")
+  <figcaption>Don’t measure the gaps, I just eyeballed this to demonstrate the concept.</figcaption>
+</figure>
 
 It’s easy to calculate the difference yourself: the distance between 1/16 and 1/32 is 0.03125 but the distance between 1/2 and 1/4 is .25.
 
@@ -56,7 +62,10 @@ Voilà! And that’s fixed point.
 
 Another thing you can do more easily with fixed point? Bring back our good friend Binary Coded Decimal. FYI this is how the majority of scientific and graphing calculators work, things that you really want to be able to get math right.
 
-{% include centerImage.html url="/assets/CobolMath/calculator.jpeg" desc="<i>Remember me? BCD baby~</i>" title="TI-84 Plus calculator" alt="Remember me? BCD baby~" %}
+<figure markdown="span">
+  ![Remember me? BCD baby~](calculator.jpeg "TI-84 Plus calculator")
+  <figcaption><i>Remember me? BCD baby~</i></figcaption>
+</figure>
 
 ### Muller’s Recurrence
 
@@ -66,7 +75,10 @@ COBOL was designed for fixed point by default, but does that mean COBOL is bette
 
 We’re going to experiment with COBOL using something called Muller’s Recurrence. Jean-Michel Muller is a French computer scientist with perhaps the best computer science job in the world. He finds ways to break computers using math. I’m sure he would say he studies reliability and accuracy problems, but no no no: _**He designs math problems that break computers**_. One such problem is his recurrence formula. Which looks something like this:
 
-{% include centerImage.html url="/assets/CobolMath/muller-recurrence.png" desc="From Muller’s Recurrence — roundoff gone wrong" title="Muller's recurrence formula" alt="Showing how float/fix point calculation differs" %}
+<figure markdown="span">
+  ![Showing how float/fix point calculation differs](muller-recurrence.png "Muller's recurrence formula")
+  <figcaption>From Muller’s Recurrence — roundoff gone wrong</figcaption>
+</figure>
 
 [Muller’s Recurrence — roundoff gone wrong](http://www.latkin.org/blog/2014/11/22/mullers-recurrence-roundoff-gone-wrong/)
 

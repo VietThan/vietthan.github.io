@@ -9,7 +9,7 @@ This is probably my most interesting story so far at this job. No lie, I really 
 
 It starts when Kobi, AppCard's Operations Director, approached me one day and say, "Hey Viet, can you look into why one of our jbrains wasn't backed up?". 
 
-<!--break-->
+<!-- more -->
 
 For context, jbrains are the on-prem devices AppCard deploys to our customers (the grocery stores). These brains sits in the grocery store's network and communicates with the various Point-of-Sales devices to administer coupons, loyalty system etc. The Jbrain is highly configurable, as each grocers have different needs and integrations.
 

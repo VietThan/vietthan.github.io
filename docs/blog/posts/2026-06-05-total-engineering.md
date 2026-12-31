@@ -11,6 +11,8 @@ For the first time in history, we faced an enemy that was actively waging total 
 
 — World War Z: An Oral History of the Zombie War, Max Brooks
 
+<!-- more -->
+
 ---
 
 This was going to be a long post, but nothing I wrote makes much sense to me. The general gist is that AI reduces the cognitive cost of "engineering", of sitting down and do research or cost-benefit analysis, etc. "Winging it" was the rational choice, because the cost of doing better was higher than the expected value of the improvement. This has changed because of AI. And this is happening across all level of humanity: from the individual to the group (company, state/society, ideology/religion, etc.). 

@@ -12,6 +12,8 @@ categories: [techs, thoughts, business]
 
 I've been thinking about betrayal, and how its after-effects spreads silently, hampering people, and teams, and projects, and partnerships, ultimately leaving a trail of just extra work and high-intensity emotions for both sides.
 
+<!-- more -->
+
 Specifically, the story goes like this. There is smaller company that is entering into a business partnership with a much bigger company. The bigger company only work with the small company because the small company already has a long-time partnership with a significant mutual client. At first, things went well, the big company just integrate with the smaller company's technology. People from both companies get to know each other a little bit. It's still business, but it's not uncomfortable.
 
 That project went great, so executives from all sides decide to take things up a notch. This time, for this new project, the smaller company is going to create some custom work that the bigger company is going to integrate with, all under the eyes and expectation of the mutual client.

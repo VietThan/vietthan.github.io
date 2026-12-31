@@ -8,7 +8,7 @@ categories: [quotes, controversial]
 > Honorable Mentions:
 >
 > Various duels and fights conducted in the Capitol or by Senators and Congressmen. Special plaudits go to: the duel in which Representative William J. Graves of Kentucky killed Representative Jonathan Cilley of Maine; the incident on February 6th 1858 in which a debate over the Kansas Territory grew into a fistfight that included over 30 Representatives; "The Battle of the Reed Rules," in which newly-elected Speaker Thomas Brackett Reed attempted to count Democrats in the chamber who were present but remaining silent to defy a quorum, after which Democrats attempted to flee before Reed had the doors ordered locked; the infamous Brooks-Sumner affair, when Preston Brooks of South Carolina beat Charles Sumner with a cane on the Senate Floor over a heated debate on slavery (which only ended when several Senators pulled pistols to restore order); and, less-famously, the caning in 1866, when Lovell Rousseau of Kentucky (a Union general during the war) caned Josiah Grinnell of Iowa, after which Rousseau was censured, resigned, and then re-elected handily in the same seat.
-><!--break-->
+><!-- more -->
 >
 > Honorable Mention: The Weather Underground
 >

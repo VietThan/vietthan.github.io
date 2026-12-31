@@ -14,7 +14,7 @@ Crypto will have it’s 2001-style GC cycle, the useful stuff will stick around 
 - [benreesman](https://news.ycombinator.com/item?id=29966533)
 
 
-<!--break-->
+<!-- more -->
 
 > I truly appreciate your experience and cynicism here. People who haven't worked in financial markets have a hard time appreciating how deep the muck can get. Which makes them especially valuable suckers for the unregulated markets.
 - wpietri in reply

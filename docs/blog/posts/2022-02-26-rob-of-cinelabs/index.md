@@ -7,6 +7,8 @@ categories: [thoughts]
 
 In tech, we use many words for old hands at coding that can weave miracles out of scraps such as wizards, greybeards, or Old [insert name here]. Today I met a wizard, and as such I would like to write about Robert Houllahan of Cinelabs.
 
+<!-- more -->
+
 I was at a "swimming party" for film processing, "swimming" because manual processing so much film takes boatloads of water, and found my way to the couch with some salad for dinner with my gf. My girlfriend then tugged on my sleeve and pointed out a quiet, unassuming man, definitely 50+, maybe even 60, beer belly showing with a camera in his side bag and one of those camo pants with lots of pockets. Oh and a man bun. Go see his linkedin for a profile lol. "That's Rob!" she said, "That's Rob!". "Who?" I asked. "Rob of Cinelabs! All Vanderbilt's student films get scanned there and I remember writing a long email to Mr. Houllahan for the first time asking.....". (Imagine a Kpop fan seeing a kpop star from afar). Somehow, Rob came to sit next to us as we had dinner, just ambled himself onto the armchair next to our couch. 
 
 My girlfriend, obviously, had to introduce herself. And then Rob told us that he is the man that helped setup Steve Cossman's scanner that I wrote about in _niche tech in film_. At that point I am piqued. One simply _knows_ that Rob is gonna be absolutely delightfully interesting. And so 25 minutes of scanner tech talk begins.
@@ -17,4 +19,7 @@ At one point, Rob stood up and goes to get more pizza. I think that meant my tim
 
 Last note: Researching online about Cinelabs, I get a distinct feeling modern filmmakers are sometimes frustrated about the lack of communication when put in an order. I think they don't realize the work that goes in processing millions of feet of film a year in such a tightly run ship. Also, since it's so very very unlikely that Rob would see this blogpost, I like to hypothesize, based on my short interaction with the glacier that is Rob Houllahan, that the man could be on the spectrum. He is a wizard though, that's for sure. Not to mention, he is a site sponsor of [cinematography.com](https://cinematography.com/), and is ALWAYS ONLINE! Seriously, check his [profile](https://cinematography.com/index.php?/profile/15580-robert-houllahan/)! He even has a [tiktok](https://www.tiktok.com/@roberthoullahan)!.
 
-{% include centerImage.html url="/assets/rob_of_cinelabs.jpg" desc="<i>Rob and me</i>" title="A meeting at Gowanus Darkroom" %}
+<figure markdown="span">
+  ![A meeting at Gowanus Darkroom](rob_of_cinelabs.jpg "A meeting at Gowanus Darkroom")
+  <figcaption><i>Rob and me</i></figcaption>
+</figure>

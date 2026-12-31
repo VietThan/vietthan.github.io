@@ -21,7 +21,7 @@ categories: [society, charity, tech]
 
 [Copenhagen Interpretation of Ethics](https://blog.jaibot.com/the-copenhagen-interpretation-of-ethics/)
 
-<!--break-->
+<!-- more -->
 
 >The Copenhagen Interpretation of quantum mechanics says that you can have a particle spinning clockwise and counterclockwise at the same time – until you look at it, at which point it definitely becomes one or the other. The theory claims that observing reality fundamentally changes it.
 >

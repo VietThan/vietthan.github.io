@@ -24,7 +24,7 @@ Thế nên tôi sẽ giả định là chúng ta đồng ý rằng,
 
 > "Sẽ thật hay nếu tất cả mọi người trên thế giới bằng cách nào đó hiểu nhau, bất kể ngôn ngữ mẹ đẻ"
 
-<!--break-->
+<!-- more -->
 
 Làm thế nào để việc này khả thi?
 
