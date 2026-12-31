@@ -1,7 +1,7 @@
 # Blog reorganization
 
 - Date: 2026-12-31
-- Status: **draft, waiting on Viet's review**. Nothing here has been built.
+- Status: **approved 2026-12-31**: option B, with the home page built for visitors first
 
 ## The short version
 
@@ -194,12 +194,8 @@ Step 1 is worth publishing even if the rest changes.
 - Searching for "Kafka" finds "a bad mood".
 - A post with a misspelled category fails the build.
 
-## Open questions for Viet
+## Decisions
 
-1. Who is the site for: mainly visitors, or mainly Viet looking things up? This
-   design leads with Writing. If it's mainly for Viet, the home page should lead with
-   search and recent clippings.
-2. Should any old posts come down? Several are from 2021-22 and quote political
-   arguments, name employers, or repost whole articles. The default is to keep all of
-   them. Anything removed from the site would still be in the public git history.
-3. Is "Viet's Logbook" the right name to bring back?
+1. The site is mainly for visitors, so the home page leads with Writing.
+2. Every old post stays online unless Viet names one to remove.
+3. The name "Viet's Logbook" comes back.
