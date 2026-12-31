@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "scaling with openvpn"
 date: 2022-02-07 21:18:07
 categories: [tech]

@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "5 interview questions: C++, Area 2"
 date: 2021-08-17 22:38:55
-categories: [tech, interview]
+categories: [tech]
 ---
 <!-- more -->
 ### Area Number Two: Object-Oriented Programming

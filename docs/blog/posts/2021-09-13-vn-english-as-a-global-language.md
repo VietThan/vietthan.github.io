@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "VN - English as a global language"
 date: 2021-09-13 22:24:32
 categories: [society]

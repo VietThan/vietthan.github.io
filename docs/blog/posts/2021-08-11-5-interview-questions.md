@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "5 interview questions"
 date: 2021-08-11 14:43:17
-categories: [tech, interview]
+categories: [tech]
 ---
 
 It's not 5 interview questions, it's 5 categories of interview questions.

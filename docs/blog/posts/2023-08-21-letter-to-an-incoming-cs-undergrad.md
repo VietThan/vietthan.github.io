@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "Letter to an incoming CS Undergrad"
 date: 2023-08-21 15:26:38
-categories: [tech, thoughts]
+categories: [career]
 ---
 
 Dear Jiana,

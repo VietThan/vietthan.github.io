@@ -24,16 +24,103 @@ theme:
       primary: teal
       accent: red
 
-plugins:
-  - search
-  - blog
-
 markdown_extensions:
   - attr_list
   - md_in_html
 
 nav:
   - index.md
-  - Blog:
+  - Writing:
     - blog/index.md
+  - Clippings:
+    - clippings/index.md
 
+# A category that isn't listed here fails the build.
+plugins:
+  - search
+  - blog:
+      categories_allowed: [tech, career, personal, society, guides]
+  - blog:
+      blog_dir: clippings
+      categories_allowed: [tech, career, society, history, money, life]
+  # Clippings lived under /blog/ until December 2026. Keep their old links working.
+  - redirects:
+      redirect_maps:
+        blog/2021/08/10/apenwarr.md: clippings/posts/2021-08-10-apenwarr.md
+        blog/2021/08/11/categories-with-jekyll.md: clippings/posts/2021-08-11-categories-with-jekyll.md
+        blog/2021/08/11/enlightenment.md: clippings/posts/2021-08-11-enlightenment.md
+        blog/2021/08/11/ewb-failure-reports.md: clippings/posts/2021-08-11-ewb-failure-reports.md
+        blog/2021/08/11/hackernews-comments.md: clippings/posts/2021-08-11-hackernews-comments.md
+        blog/2021/08/11/initial-jekyll-github-page-blog-guide.md: clippings/posts/2021-08-11-initial-jekyll-github-page-blog-guide.md
+        blog/2021/08/11/jekyll-previous-and-next.md: clippings/posts/2021-08-11-jekyll-previous-and-next.md
+        blog/2021/08/11/jersey-style.md: clippings/posts/2021-08-11-jersey-style.md
+        blog/2021/08/11/penetration-testing.md: clippings/posts/2021-08-11-penetration-testing.md
+        blog/2021/08/11/trust-game.md: clippings/posts/2021-08-11-trust-game.md
+        blog/2021/08/11/why-write-blog.md: clippings/posts/2021-08-11-why-write-blog.md
+        blog/2021/08/12/career-framework.md: clippings/posts/2021-08-12-career-framework.md
+        blog/2021/08/12/glue.md: clippings/posts/2021-08-12-glue.md
+        blog/2021/08/12/is-cobol-holding-you-hostage-with-math.md: clippings/posts/2021-08-12-is-cobol-holding-you-hostage-with-math/index.md
+        blog/2021/08/12/un-me.md: clippings/posts/2021-08-12-un-me.md
+        blog/2021/08/15/a-glimpse-of-the-future.md: clippings/posts/2021-08-15-a-glimpse-of-the-future.md
+        blog/2021/08/15/reading-reddit-netsec.md: clippings/posts/2021-08-15-reading-reddit-netsec.md
+        blog/2021/08/17/conservative-universities.md: clippings/posts/2021-08-17-conservative-universities.md
+        blog/2021/08/17/vietnam-pows.md: clippings/posts/2021-08-17-vietnam-pows.md
+        blog/2021/08/17/warrior-society.md: clippings/posts/2021-08-17-warrior-society.md
+        blog/2021/08/17/why-translate.md: clippings/posts/2021-08-17-why-translate.md
+        blog/2021/08/18/compiler-magic.md: clippings/posts/2021-08-18-compiler-magic.md
+        blog/2021/08/27/are-we-the-baddies.md: clippings/posts/2021-08-27-are-we-the-baddies.md
+        blog/2021/08/30/redundant-data.md: clippings/posts/2021-08-30-redundant-data.md
+        blog/2021/09/06/javascript-quirks.md: clippings/posts/2021-09-06-javascript-quirks.md
+        blog/2021/09/06/m1-linux-driver.md: clippings/posts/2021-09-06-m1-linux-driver.md
+        blog/2021/09/07/thank-you-old-coworker.md: clippings/posts/2021-09-07-thank-you-old-coworker.md
+        blog/2021/10/06/chinese-debt-trap.md: clippings/posts/2021-10-06-chinese-debt-trap.md
+        blog/2021/10/06/f-35-was-a-success.md: clippings/posts/2021-10-06-f-35-was-a-success.md
+        blog/2021/10/06/is-there-a-paradox-of-tolerance.md: clippings/posts/2021-10-06-is-there-a-paradox-of-tolerance.md
+        blog/2021/10/06/societal-confidence.md: clippings/posts/2021-10-06-societal-confidence.md
+        blog/2021/10/06/stalin-believed-he-was-a-social-scientist.md: clippings/posts/2021-10-06-stalin-believed-he-was-a-social-scientist.md
+        blog/2021/10/07/irony-as-a-mode-of-political-action.md: clippings/posts/2021-10-07-irony-as-a-mode-of-political-action.md
+        blog/2021/10/07/rebuttal-on-hbd.md: clippings/posts/2021-10-07-rebuttal-on-hbd.md
+        blog/2021/10/07/utilitarianism-is-incompatible-with-certain-multiverse-theories.md: clippings/posts/2021-10-07-utilitarianism-is-incompatible-with-certain-multiverse-theories.md
+        blog/2021/10/11/social-graph.md: clippings/posts/2021-10-11-social-graph.md
+        blog/2021/10/12/a-bad-mood.md: clippings/posts/2021-10-12-a-bad-mood.md
+        blog/2021/10/13/why-dont-mc-change-the-world.md: clippings/posts/2021-10-13-why-dont-mc-change-the-world.md
+        blog/2021/10/19/bits-between-the-bits.md: clippings/posts/2021-10-19-bits-between-the-bits.md
+        blog/2021/10/19/copenhagen-interpretation-of-ethics.md: clippings/posts/2021-10-19-copenhagen-interpretation-of-ethics.md
+        blog/2022/01/14/setting-personal-blog-on-work-machine.md: clippings/posts/2022-01-14-setting-personal-blog-on-work-machine.md
+        blog/2022/01/20/a-million-in-today-dollars.md: clippings/posts/2022-01-20-a-million-in-today-dollars.md
+        blog/2022/01/20/are-americans-the-bad-guy-in-foreign-films.md: clippings/posts/2022-01-20-are-americans-the-bad-guy-in-foreign-films.md
+        blog/2022/01/20/bullshit-jobs.md: clippings/posts/2022-01-20-bullshit-jobs.md
+        blog/2022/01/20/defense-is-higher-prestige.md: clippings/posts/2022-01-20-defense-is-higher-prestige.md
+        blog/2022/01/20/democracy-as-a-terminal-value.md: clippings/posts/2022-01-20-democracy-as-a-terminal-value.md
+        blog/2022/01/20/discussion-on-hackernews-about-census-2020.md: clippings/posts/2022-01-20-discussion-on-hackernews-about-census-2020.md
+        blog/2022/01/20/eldritch-sun.md: clippings/posts/2022-01-20-eldritch-sun/index.md
+        blog/2022/01/20/engineered-omicron.md: clippings/posts/2022-01-20-engineered-omicron.md
+        blog/2022/01/20/flower-pop-up-in-a-field-of-snow.md: clippings/posts/2022-01-20-flower-pop-up-in-a-field-of-snow.md
+        blog/2022/01/20/friends-come-and-go.md: clippings/posts/2022-01-20-friends-come-and-go.md
+        blog/2022/01/20/it-looks-like-a-product-but-is-secretly-a-subscription.md: clippings/posts/2022-01-20-it-looks-like-a-product-but-is-secretly-a-subscription.md
+        blog/2022/01/20/last-enslaver-in-senate.md: clippings/posts/2022-01-20-last-enslaver-in-senate/index.md
+        blog/2022/01/20/latch.md: clippings/posts/2022-01-20-latch.md
+        blog/2022/01/20/microsoft-acquires-activision-blizzard.md: clippings/posts/2022-01-20-microsoft-acquires-activision-blizzard.md
+        blog/2022/01/20/no-one-witnessed-their-heroism.md: clippings/posts/2022-01-20-no-one-witnessed-their-heroism.md
+        blog/2022/01/20/smoke-filled-dark-pools.md: clippings/posts/2022-01-20-smoke-filled-dark-pools.md
+        blog/2022/01/20/society-is-not-ready.md: clippings/posts/2022-01-20-society-is-not-ready.md
+        blog/2022/01/20/teenagers-lost-rights.md: clippings/posts/2022-01-20-teenagers-lost-rights.md
+        blog/2022/01/20/the-man-who-mistook-his-wife-for-a-hat.md: clippings/posts/2022-01-20-the-man-who-mistook-his-wife-for-a-hat.md
+        blog/2022/01/20/they-are-talking-about-that-big-cat.md: clippings/posts/2022-01-20-they-are-talking-about-that-big-cat.md
+        blog/2022/01/20/this-without-that.md: clippings/posts/2022-01-20-this-without-that.md
+        blog/2022/01/20/when-my-wife-developed-alzheimers.md: clippings/posts/2022-01-20-when-my-wife-developed-alzheimers.md
+        blog/2022/01/20/why-do-you-suppose-were-here.md: clippings/posts/2022-01-20-why-do-you-suppose-we-are-here.md
+        blog/2022/01/21/baby-boomer-christmases.md: clippings/posts/2022-01-21-baby-boomer-christmases.md
+        blog/2022/01/21/god-laughs-and-decides.md: clippings/posts/2022-01-21-god-laughs-and-decides.md
+        blog/2022/01/21/nothing-else-to-be-done.md: clippings/posts/2022-01-21-nothing-else-to-be-done.md
+        blog/2022/01/21/the-shopping-cart.md: clippings/posts/2022-01-21-the-shopping-cart.md
+        blog/2022/02/03/comparison-is-the-thief-of-joy.md: clippings/posts/2022-02-03-comparison-is-the-thief-of-joy.md
+        blog/2022/02/26/you-are-not-the-tool.md: clippings/posts/2022-02-26-you-are-not-the-tool.md
+        blog/2022/03/17/america---europe---national-identity-and-divorces.md: clippings/posts/2022-03-17-america-europe-national-identity-and-divorces.md
+        blog/2022/03/17/links-january-2022.md: clippings/posts/2022-03-17-links-january-2022.md
+        blog/2022/03/17/ribbonfarm.md: clippings/posts/2022-03-17-ribbonfarm.md
+        blog/2022/03/17/thich-nhat-hanh-died.md: clippings/posts/2022-03-17-thich-nhat-hanh-died.md
+        blog/2022/03/18/conflict-theorists.md: clippings/posts/2022-03-18-conflict-theorists.md
+        blog/2022/03/18/line-goes-up.md: clippings/posts/2022-03-18-line-goes-up.md
+        blog/2022/03/18/themotte-pre-ukraine.md: clippings/posts/2022-03-18-themotte-pre-ukraine.md
+        blog/2022/03/18/us-capitol-attacks.md: clippings/posts/2022-03-18-us-capitol-attacks.md

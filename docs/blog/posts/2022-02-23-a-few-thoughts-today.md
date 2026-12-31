@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "a few thoughts today"
 date: 2022-02-23 21:12:13
 categories: [personal]

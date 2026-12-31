@@ -1,0 +1,9 @@
+---
+title: "are americans the bad guy in foreign films?"
+date: 2022-01-20 21:57:20
+categories: [society]
+---
+
+> Q: are americans the bad guy in foreign films?
+>
+>A: they're called documentaries

@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "Rob of Cinelabs"
 date: 2022-02-26 00:53:01
-categories: [thoughts]
+categories: [tech]
 ---
 
 In tech, we use many words for old hands at coding that can weave miracles out of scraps such as wizards, greybeards, or Old [insert name here]. Today I met a wizard, and as such I would like to write about Robert Houllahan of Cinelabs.

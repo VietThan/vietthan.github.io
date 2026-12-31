@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "niche tech in film"
 date: 2022-02-21 21:34:09
-categories: [tech, charity, personal]
+categories: [tech]
 ---
 
 I just want to post about this sexy beast that is currently situated at the Mono No Aware film lab in Brooklyn, New York. Let me try colorfully recount what Steve Cossman, Mono's director, tells me:

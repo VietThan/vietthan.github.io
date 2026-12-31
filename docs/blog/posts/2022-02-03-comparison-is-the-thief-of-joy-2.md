@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "comparison is the thief of joy 2"
 date: 2022-02-03 22:10:23
 categories: [personal]

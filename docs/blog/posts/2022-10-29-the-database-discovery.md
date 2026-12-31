@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "the database discovery"
 date: 2022-10-29 20:33:25
-categories: [tech, work, career, interview]
+categories: [tech]
 ---
 
 This is probably my most interesting story so far at this job. No lie, I really did discover a database in production that no one else knew existed.

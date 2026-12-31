@@ -1,8 +1,7 @@
 ---
-layout: post
 title: "the data recovery"
 date: 2022-10-28 23:20:06
-categories: [tech, work, career, interview]
+categories: [tech]
 ---
 
 Many developers will have done this, some probably do this as a daily routine, but a recent work of mine on a data recovery job felt like a latest expression of my career's progress so far.

@@ -1,5 +1,4 @@
 ---
-layout: post
 title: "obsession"
 date: 2023-02-13 21:46:44
 categories: [personal]

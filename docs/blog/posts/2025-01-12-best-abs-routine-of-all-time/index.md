@@ -1,11 +1,8 @@
 ---
-draft: false 
+title: "Best Abs Routine of All Time"
 date: 2025-01-12
-categories:
-  - guides
+categories: [guides]
 ---
-
-# Best Abs Routine of All Time
 
 ## 1. Overview
 

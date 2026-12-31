@@ -1,10 +1,8 @@
 ---
-draft: false 
+title: "Betrayal is insidious"
 date: 2025-05-15
-categories: [techs, thoughts, business]
+categories: [career]
 ---
-
-# Betrayal is insidious
 
 > in·sid·i·ous — /inˈsidēəs/ — adjective
 > 
