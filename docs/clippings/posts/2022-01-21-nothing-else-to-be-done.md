@@ -5,6 +5,7 @@ categories: [career, tech]
 ---
 
 > After 25 years of career, I still have to see an organization where things are so perfect that:
+>
 >- no refactoring is needed
 >- no additional documentation is useful, it's all there shiny and beautiful. And it updates itself nightly.
 > - logging/monitoring/diagnostic tools are perfect

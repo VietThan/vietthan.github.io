@@ -82,6 +82,7 @@ We’re going to experiment with COBOL using something called Muller’s Recurre
 [Muller’s Recurrence — roundoff gone wrong](http://www.latkin.org/blog/2014/11/22/mullers-recurrence-roundoff-gone-wrong/)
 
 That doesn’t look so scary does it? The recurrence problem is useful for our purposes because:
+
 - It is straight forward math, no complicated formulas or concepts
 - We start off with two decimal places, so it’s easy to imagine this happening with a currency calculation.
 - The error produced is not a slight rounding error but orders of magnitude off.

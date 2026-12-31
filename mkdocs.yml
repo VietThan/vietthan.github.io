@@ -1,4 +1,5 @@
-site_name: Viet Than Blogging
+site_name: Viet's Logbook
+site_description: Writing and clippings by Viet Than, a software engineer from Vietnam.
 site_url: https://vietthan.github.io
 theme:
   name: material
@@ -29,11 +30,12 @@ markdown_extensions:
   - md_in_html
 
 nav:
-  - index.md
+  - Home: index.md
   - Writing:
     - blog/index.md
   - Clippings:
     - clippings/index.md
+  - About: about.md
 
 # A category that isn't listed here fails the build.
 plugins:

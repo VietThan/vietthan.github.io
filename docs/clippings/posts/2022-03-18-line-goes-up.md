@@ -8,6 +8,8 @@ Crypto and its problems
 
 ["Line Goes Up – The Problem With NFTs" - Folding Ideas](https://www.youtube.com/watch?v=YQ_xWvX1n9g)
 
+<!-- more -->
+
 and
 
 > \[M]arkets are distributed systems.

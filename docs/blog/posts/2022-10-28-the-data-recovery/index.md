@@ -18,6 +18,7 @@ After being notified by some customers, AppCard discovered that a real-time SQS 
 </figure>
 
 Based on business considerations, we decided that it would be best if we could recover the data without needing help from the third-party (instead of telling them that they should be doing this because after all it's their fault). When the integration lead hesitated to take on this responsibility due to allocation constraints, I volunteered to take on the challenge. There were two components I had to address before even committing (because free credits for customers are expensive but simple):
+
 1. Is it possible to retrieve the data from the third-party's available API?
 2. How long would it take to implement this?
 
