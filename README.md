@@ -4,25 +4,32 @@ Viet's Logbook, built with [Material for MkDocs](https://squidfunk.github.io/mkd
 
 ## Add a post
 
-1. Pick a section:
-    - `docs/blog/posts/` for **Writing**: mostly my own words
-    - `docs/clippings/posts/` for **Clippings**: mostly quotes or links
-2. Create `YYYY-MM-DD-some-title.md`. If it has images, create
-   `YYYY-MM-DD-some-title/index.md` and put the images beside it.
-3. Start the file with:
+```shell
+scripts/new-post "Some title"                         # mostly my own words
+scripts/new-clipping "Some title" -u https://...      # mostly quotes or links
+```
 
-    ```yaml
-    ---
-    title: "Some title"
-    date: 2026-12-31
-    categories: [tech]
-    ---
-    ```
+Each asks for a category, then prints the file it made. Options for both:
 
-    The allowed categories are listed in `mkdocs.yml`; any other fails the build. Add
-    `draft: true` to keep a post off the published site.
+- `-c tech`: set the category without being asked
+- `-i`: make a folder, so images can sit beside the text
+- `-d`: make it a draft, which stays off the published site
+- `-e`: open it in `$EDITOR`
 
-4. In a longer post, put `<!-- more -->` where the preview should stop.
+In a longer post, put `<!-- more -->` where the preview should stop.
+
+The scripts need the venv from "Run locally". To add a post by hand, create
+`docs/blog/posts/YYYY-MM-DD-some-title.md` (or `docs/clippings/posts/...`) starting with:
+
+```yaml
+---
+title: "Some title"
+date: 2026-12-31
+categories: [tech]
+---
+```
+
+The allowed categories are listed in `mkdocs.yml`; any other fails the build.
 
 A post's URL comes from its `date` and `title`, so changing either one breaks old links.
 

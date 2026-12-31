@@ -1,0 +1,8 @@
+#!/bin/sh
+# Usage: scripts/new-post "Some title"   (--help for options)
+root=$(cd "$(dirname "$0")/.." && pwd)
+if [ ! -x "$root/venv/bin/python" ]; then
+    echo "No venv yet. Set it up first: see 'Run locally' in README.md" >&2
+    exit 1
+fi
+exec "$root/venv/bin/python" "$root/scripts/new.py" post "$@"
