@@ -1,0 +1,1568 @@
+
+<!doctype html>
+<html lang="en" class="no-js">
+  <head>
+    
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width,initial-scale=1">
+      
+        <meta name="description" content="Writing and clippings by Viet Than, a software engineer from Vietnam.">
+      
+      
+      
+        <link rel="canonical" href="https://vietthan.github.io/blog/2026/12/31/how-to-structure-an-engineering-bible/">
+      
+      
+        <link rel="prev" href="../../../06/05/total-engineering/">
+      
+      
+      
+      <link rel="icon" href="../../../../../assets/images/favicon.png">
+      <meta name="generator" content="mkdocs-1.6.1, mkdocs-material-9.5.49">
+    
+    
+      
+        <title>How to Structure an Engineering Bible - Viet's Logbook</title>
+      
+    
+    
+      <link rel="stylesheet" href="../../../../../assets/stylesheets/main.6f8fc17f.min.css">
+      
+        
+        <link rel="stylesheet" href="../../../../../assets/stylesheets/palette.06af60db.min.css">
+      
+      
+
+
+    
+    
+      
+    
+    
+      
+        
+        
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Roboto:300,300i,400,400i,700,700i%7CRoboto+Mono:400,400i,700,700i&display=fallback">
+        <style>:root{--md-text-font:"Roboto";--md-code-font:"Roboto Mono"}</style>
+      
+    
+    
+    <script>__md_scope=new URL("../../../../..",location),__md_hash=e=>[...e].reduce(((e,_)=>(e<<5)-e+_.charCodeAt(0)),0),__md_get=(e,_=localStorage,t=__md_scope)=>JSON.parse(_.getItem(t.pathname+"."+e)),__md_set=(e,_,t=localStorage,a=__md_scope)=>{try{t.setItem(a.pathname+"."+e,JSON.stringify(_))}catch(e){}}</script>
+    
+      
+
+    
+    
+    
+  </head>
+  
+  
+    
+    
+      
+    
+    
+    
+    
+    <body dir="ltr" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="red">
+  
+    
+    <input class="md-toggle" data-md-toggle="drawer" type="checkbox" id="__drawer" autocomplete="off">
+    <input class="md-toggle" data-md-toggle="search" type="checkbox" id="__search" autocomplete="off">
+    <label class="md-overlay" for="__drawer"></label>
+    <div data-md-component="skip">
+      
+        
+        <a href="#1-the-structure" class="md-skip">
+          Skip to content
+        </a>
+      
+    </div>
+    <div data-md-component="announce">
+      
+    </div>
+    
+    
+      
+
+<header class="md-header" data-md-component="header">
+  <nav class="md-header__inner md-grid" aria-label="Header">
+    <a href="../../../../.." title="Viet&#39;s Logbook" class="md-header__button md-logo" aria-label="Viet's Logbook" data-md-component="logo">
+      
+  <img src="../../../../../assets/lego_me.png" alt="logo">
+
+    </a>
+    <label class="md-header__button md-icon" for="__drawer">
+      
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M3 6h18v2H3zm0 5h18v2H3zm0 5h18v2H3z"/></svg>
+    </label>
+    <div class="md-header__title" data-md-component="header-title">
+      <div class="md-header__ellipsis">
+        <div class="md-header__topic">
+          <span class="md-ellipsis">
+            Viet's Logbook
+          </span>
+        </div>
+        <div class="md-header__topic" data-md-component="header-topic">
+          <span class="md-ellipsis">
+            
+              How to Structure an Engineering Bible
+            
+          </span>
+        </div>
+      </div>
+    </div>
+    
+      
+        <form class="md-header__option" data-md-component="palette">
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="default" data-md-color-primary="teal" data-md-color-accent="red"  aria-label="Switch to dark mode"  type="radio" name="__palette" id="__palette_0">
+    
+      <label class="md-header__button md-icon" title="Switch to dark mode" for="__palette_1" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 8a4 4 0 0 0-4 4 4 4 0 0 0 4 4 4 4 0 0 0 4-4 4 4 0 0 0-4-4m0 10a6 6 0 0 1-6-6 6 6 0 0 1 6-6 6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+    
+    
+    
+    <input class="md-option" data-md-color-media="" data-md-color-scheme="slate" data-md-color-primary="teal" data-md-color-accent="red"  aria-label="Switch to light mode"  type="radio" name="__palette" id="__palette_1">
+    
+      <label class="md-header__button md-icon" title="Switch to light mode" for="__palette_0" hidden>
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 18c-.89 0-1.74-.2-2.5-.55C11.56 16.5 13 14.42 13 12s-1.44-4.5-3.5-5.45C10.26 6.2 11.11 6 12 6a6 6 0 0 1 6 6 6 6 0 0 1-6 6m8-9.31V4h-4.69L12 .69 8.69 4H4v4.69L.69 12 4 15.31V20h4.69L12 23.31 15.31 20H20v-4.69L23.31 12z"/></svg>
+      </label>
+    
+  
+</form>
+      
+    
+    
+      <script>var palette=__md_get("__palette");if(palette&&palette.color){if("(prefers-color-scheme)"===palette.color.media){var media=matchMedia("(prefers-color-scheme: light)"),input=document.querySelector(media.matches?"[data-md-color-media='(prefers-color-scheme: light)']":"[data-md-color-media='(prefers-color-scheme: dark)']");palette.color.media=input.getAttribute("data-md-color-media"),palette.color.scheme=input.getAttribute("data-md-color-scheme"),palette.color.primary=input.getAttribute("data-md-color-primary"),palette.color.accent=input.getAttribute("data-md-color-accent")}for(var[key,value]of Object.entries(palette.color))document.body.setAttribute("data-md-color-"+key,value)}</script>
+    
+    
+    
+      <label class="md-header__button md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+      </label>
+      <div class="md-search" data-md-component="search" role="dialog">
+  <label class="md-search__overlay" for="__search"></label>
+  <div class="md-search__inner" role="search">
+    <form class="md-search__form" name="search">
+      <input type="text" class="md-search__input" name="query" aria-label="Search" placeholder="Search" autocapitalize="off" autocorrect="off" autocomplete="off" spellcheck="false" data-md-component="search-query" required>
+      <label class="md-search__icon md-icon" for="__search">
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.5 3A6.5 6.5 0 0 1 16 9.5c0 1.61-.59 3.09-1.56 4.23l.27.27h.79l5 5-1.5 1.5-5-5v-.79l-.27-.27A6.52 6.52 0 0 1 9.5 16 6.5 6.5 0 0 1 3 9.5 6.5 6.5 0 0 1 9.5 3m0 2C7 5 5 7 5 9.5S7 14 9.5 14 14 12 14 9.5 12 5 9.5 5"/></svg>
+        
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+      </label>
+      <nav class="md-search__options" aria-label="Search">
+        
+        <button type="reset" class="md-search__icon md-icon" title="Clear" aria-label="Clear" tabindex="-1">
+          
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 6.41 17.59 5 12 10.59 6.41 5 5 6.41 10.59 12 5 17.59 6.41 19 12 13.41 17.59 19 19 17.59 13.41 12z"/></svg>
+        </button>
+      </nav>
+      
+    </form>
+    <div class="md-search__output">
+      <div class="md-search__scrollwrap" tabindex="0" data-md-scrollfix>
+        <div class="md-search-result" data-md-component="search-result">
+          <div class="md-search-result__meta">
+            Initializing search
+          </div>
+          <ol class="md-search-result__list" role="presentation"></ol>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+    
+    
+  </nav>
+  
+</header>
+    
+    <div class="md-container" data-md-component="container">
+      
+      
+        
+          
+            
+<nav class="md-tabs" aria-label="Tabs" data-md-component="tabs">
+  <div class="md-grid">
+    <ul class="md-tabs__list">
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../.." class="md-tabs__link">
+        
+  
+    
+  
+  Home
+
+      </a>
+    </li>
+  
+
+      
+        
+  
+  
+    
+  
+  
+    
+    
+      <li class="md-tabs__item md-tabs__item--active">
+        <a href="../../../../" class="md-tabs__link">
+          
+  
+  Writing
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    
+    
+      <li class="md-tabs__item">
+        <a href="../../../../../clippings/" class="md-tabs__link">
+          
+  
+  Clippings
+
+        </a>
+      </li>
+    
+  
+
+      
+        
+  
+  
+  
+    <li class="md-tabs__item">
+      <a href="../../../../../about/" class="md-tabs__link">
+        
+  
+    
+  
+  About
+
+      </a>
+    </li>
+  
+
+      
+    </ul>
+  </div>
+</nav>
+          
+        
+      
+      <main class="md-main" data-md-component="main">
+        <div class="md-main__inner md-grid">
+          
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--primary" data-md-component="sidebar" data-md-type="navigation" hidden>
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+
+  
+
+
+<nav class="md-nav md-nav--primary md-nav--lifted" aria-label="Navigation" data-md-level="0">
+  <label class="md-nav__title" for="__drawer">
+    <a href="../../../../.." title="Viet&#39;s Logbook" class="md-nav__button md-logo" aria-label="Viet's Logbook" data-md-component="logo">
+      
+  <img src="../../../../../assets/lego_me.png" alt="logo">
+
+    </a>
+    Viet's Logbook
+  </label>
+  
+  <ul class="md-nav__list" data-md-scrollfix>
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../.." class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Home
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+      
+      
+  
+  
+    
+  
+  
+  
+    
+    
+    
+      
+        
+        
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--active md-nav__item--section md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2" checked>
+        
+          
+          <label class="md-nav__link" for="__nav_2" id="__nav_2_label" tabindex="">
+            
+  
+  <span class="md-ellipsis">
+    Writing
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_2_label" aria-expanded="true">
+          <label class="md-nav__title" for="__nav_2">
+            <span class="md-nav__icon md-icon"></span>
+            Writing
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+    
+  
+  
+    
+  
+  
+    <li class="md-nav__item md-nav__item--active">
+      <a href="../../../../" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Writing
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_2" id="__nav_2_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Archive
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_2">
+            <span class="md-nav__icon md-icon"></span>
+            Archive
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2026/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2026
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2025/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2025
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2023/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2023
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2022/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2022
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../archive/2021/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2021
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_2_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_2_3" id="__nav_2_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Categories
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_2_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_2_3">
+            <span class="md-nav__icon md-icon"></span>
+            Categories
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../category/career/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    career
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../category/guides/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    guides
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../category/personal/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    personal
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../category/society/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    society
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../category/tech/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    tech
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3" id="__nav_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Clippings
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="1" aria-labelledby="__nav_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3">
+            <span class="md-nav__icon md-icon"></span>
+            Clippings
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    Clippings
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_2" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_2" id="__nav_3_2_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Archive
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_2_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_2">
+            <span class="md-nav__icon md-icon"></span>
+            Archive
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/archive/2022/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2022
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/archive/2021/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    2021
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+  
+    
+    
+    
+      
+      
+    
+    
+    <li class="md-nav__item md-nav__item--nested">
+      
+        
+        
+        <input class="md-nav__toggle md-toggle " type="checkbox" id="__nav_3_3" >
+        
+          
+          <label class="md-nav__link" for="__nav_3_3" id="__nav_3_3_label" tabindex="0">
+            
+  
+  <span class="md-ellipsis">
+    Categories
+  </span>
+  
+
+            <span class="md-nav__icon md-icon"></span>
+          </label>
+        
+        <nav class="md-nav" data-md-level="2" aria-labelledby="__nav_3_3_label" aria-expanded="false">
+          <label class="md-nav__title" for="__nav_3_3">
+            <span class="md-nav__icon md-icon"></span>
+            Categories
+          </label>
+          <ul class="md-nav__list" data-md-scrollfix>
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/category/career/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    career
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/category/history/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    history
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/category/life/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    life
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/category/money/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    money
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/category/society/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    society
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+              
+                
+  
+  
+  
+    
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../clippings/category/tech/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    tech
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+              
+            
+          </ul>
+        </nav>
+      
+    </li>
+  
+
+    
+      
+      
+  
+  
+  
+  
+    <li class="md-nav__item">
+      <a href="../../../../../about/" class="md-nav__link">
+        
+  
+  <span class="md-ellipsis">
+    About
+  </span>
+  
+
+      </a>
+    </li>
+  
+
+    
+  </ul>
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+            
+              
+                
+              
+              <div class="md-sidebar md-sidebar--secondary" data-md-component="sidebar" data-md-type="toc" >
+                <div class="md-sidebar__scrollwrap">
+                  <div class="md-sidebar__inner">
+                    
+
+<nav class="md-nav md-nav--secondary" aria-label="Table of contents">
+  
+  
+  
+  
+    <label class="md-nav__title" for="__toc">
+      <span class="md-nav__icon md-icon"></span>
+      Table of contents
+    </label>
+    <ul class="md-nav__list" data-md-component="toc" data-md-scrollfix>
+      
+        <li class="md-nav__item">
+  <a href="#1-the-structure" class="md-nav__link">
+    <span class="md-ellipsis">
+      1. The structure
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#2-general-principles" class="md-nav__link">
+    <span class="md-ellipsis">
+      2. General principles
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#3-the-categories" class="md-nav__link">
+    <span class="md-ellipsis">
+      3. The categories
+    </span>
+  </a>
+  
+    <nav class="md-nav" aria-label="3. The categories">
+      <ul class="md-nav__list">
+        
+          <li class="md-nav__item">
+  <a href="#31-architecture-decisions-adr" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.1. Architecture Decisions (ADR)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#32-functional-specifications-fs" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.2. Functional Specifications (FS)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#33-guides-and-best-practices-gbp" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.3. Guides and Best Practices (GBP)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#34-partner-integration-profiles-pip" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.4. Partner Integration Profiles (PIP)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#35-incident-reports-incident" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.5. Incident Reports (INCIDENT)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#36-product-requirements-ticket-prd" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.6. Product Requirements (TICKET / PRD)
+    </span>
+  </a>
+  
+</li>
+        
+          <li class="md-nav__item">
+  <a href="#37-runbooks-rb" class="md-nav__link">
+    <span class="md-ellipsis">
+      3.7. Runbooks (RB)
+    </span>
+  </a>
+  
+</li>
+        
+      </ul>
+    </nav>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#4-how-the-categories-work-together" class="md-nav__link">
+    <span class="md-ellipsis">
+      4. How the categories work together
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
+  <a href="#5-beyond-engineering" class="md-nav__link">
+    <span class="md-ellipsis">
+      5. Beyond engineering
+    </span>
+  </a>
+  
+</li>
+      
+    </ul>
+  
+</nav>
+                  </div>
+                </div>
+              </div>
+            
+          
+          
+  <div class="md-content md-content--post" data-md-component="content">
+    <div class="md-sidebar md-sidebar--post" data-md-component="sidebar" data-md-type="navigation">
+      <div class="md-sidebar__scrollwrap">
+        <div class="md-sidebar__inner md-post">
+          <nav class="md-nav md-nav--primary">
+            <div class="md-post__back">
+              <div class="md-nav__title md-nav__container">
+                <a href="../../../../" class="md-nav__link">
+                  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M20 11v2H8l5.5 5.5-1.42 1.42L4.16 12l7.92-7.92L13.5 5.5 8 11z"/></svg>
+                  <span class="md-ellipsis">
+                    Back to index
+                  </span>
+                </a>
+              </div>
+            </div>
+            
+            <ul class="md-post__meta md-nav__list">
+              <li class="md-nav__item md-nav__item--section">
+                <div class="md-post__title">
+                  <span class="md-ellipsis">
+                    Metadata
+                  </span>
+                </div>
+                <nav class="md-nav">
+                  <ul class="md-nav__list">
+                    <li class="md-nav__item">
+                      <div class="md-nav__link">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M19 19H5V8h14m-3-7v2H8V1H6v2H5c-1.11 0-2 .89-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2h-1V1m-1 11h-5v5h5z"/></svg>
+                        <time datetime="2026-12-31 18:25:02+00:00" class="md-ellipsis">December 31, 2026</time>
+                      </div>
+                    </li>
+                    
+                    
+                      <li class="md-nav__item">
+                        <div class="md-nav__link">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 3v15h3V3zm3 2 4 13 3-1-4-13zM5 5v13h3V5zM3 19v2h18v-2z"/></svg>
+                          <span class="md-ellipsis">
+                            in
+                            
+                              <a href="../../../../category/tech/">tech</a></span>
+                        </div>
+                      </li>
+                    
+                    
+                      
+                      <li class="md-nav__item">
+                        <div class="md-nav__link">
+                          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M12 20a8 8 0 0 0 8-8 8 8 0 0 0-8-8 8 8 0 0 0-8 8 8 8 0 0 0 8 8m0-18a10 10 0 0 1 10 10 10 10 0 0 1-10 10C6.47 22 2 17.5 2 12A10 10 0 0 1 12 2m.5 5v5.25l4.5 2.67-.75 1.23L11 13V7z"/></svg>
+                          <span class="md-ellipsis">
+                            
+                              8 min read
+                            
+                          </span>
+                        </div>
+                      </li>
+                    
+                  </ul>
+                </nav>
+              </li>
+            </ul>
+          </nav>
+          
+        </div>
+      </div>
+    </div>
+    <article class="md-content__inner md-typeset">
+      
+        
+
+
+  <h1>How to Structure an Engineering Bible</h1>
+
+<p>Every tech founder, CTO, and team lead cares about "engineering culture". Many quickly realize that the best way to create a strong one is to write it down. Writing clarifies thinking, promotes discussion and alignment, and helps new engineers get up to speed.</p>
+<p>Two amazing examples of engineering bibles are the <a href="https://rfd.shared.oxide.computer/">RFDs at Oxide</a> and the <a href="https://handbook.gitlab.com/handbook/engineering/">GitLab Engineering Handbook</a>. Yet I always thought both were missing a good structure.</p>
+<p>Take Oxide. <a href="https://rfd.shared.oxide.computer/rfd/0595">RFD-595</a> is a great document on the implementation of a plugin, but it is not the same <em>kind</em> of document as <a href="https://rfd.shared.oxide.computer/rfd/0003">RFD-003</a>, which is about how Oxide likes to do hiring. One matters to the whole company, the other to the people working on that plugin, yet both sit in the same numbered list. Oxide alleviates this somewhat with tags, but it is still hard to browse the list and find the important ones. GitLab's handbook is very thorough, but I always end up using the search function because I can't work out how to browse it.</p>
+<p>Over the last two years, I've built what can best be described as an "engineering bible" for my engineering organization. As we worked out the kinks, we landed on a structure that I think works well for passing down important lessons, so that knowledge stays accessible to each generation of the organization. I think it could even work outside engineering.</p>
+<!-- more -->
+
+<h2 id="1-the-structure">1. The structure</h2>
+<pre><code>.
+├── architecture-decisions/
+│   ├── adr-001-write-architecture-decisions/
+│   ├── adr-002-write-functional-specifications/
+│   ├── adr-003-use-github/
+│   ├── adr-004-use-okta-for-staff-tools/
+│   ├── adr-005-write-guides-and-best-practices/
+│   └── adr-006-use-vonage-for-sms/
+├── functional-specifications/
+│   ├── fs-001-main-api-service/
+│   │   ├── fs-001-01-accounts/
+│   │   ├── fs-001-02-authentication/
+│   │   │   ├── README.md
+│   │   │   ├── login.plantuml
+│   │   │   ├── login.png
+│   │   │   ├── logout.plantuml
+│   │   │   └── logout.png
+│   │   └── fs-001-03-outbound-communications/
+│   │       ├── fs-001-03-01-outbound-email/
+│   │       └── fs-001-03-02-outbound-sms/
+│   └── fs-002-asynchronous-worker-service/
+├── guides-and-best-practices/
+│   ├── gbp-001-rest-api-best-practices/
+│   └── gbp-002-postgres-best-practices/
+├── incident-reports/
+│   └── incident-001-route-failures/
+├── partner-integration-profiles/
+│   ├── pip-001-callcorp/
+│   │   ├── pip-001-01-callcorp-account/
+│   │   └── pip-001-02-callcorp-webhooks/
+│   └── pip-stripe/
+├── product-requirements/
+│   ├── ticket-001-main-api-service/
+│   └── ticket-002-add-accounts-apis/
+└── runbooks/
+    └── rb-001-main-api-service/
+        ├── rb-001-01-failover.md
+        └── rb-001-02-rotate-okta-keys.md
+</code></pre>
+<p>Yeap, that's it. Most documents are folders with a <code>README.md</code> inside (I've left most of them out above), so diagrams and other files can live right next to the text.</p>
+<p>Each category answers a different question, and each one ages differently:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>Prefix</th>
+<th>Question it answers</th>
+<th>How it ages</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architecture decision</td>
+<td><code>ADR</code></td>
+<td>Why did we choose this?</td>
+<td>Rarely changed; replaced by a newer decision</td>
+</tr>
+<tr>
+<td>Functional specification</td>
+<td><code>FS</code></td>
+<td>What does this system do?</td>
+<td>Updated with the system</td>
+</tr>
+<tr>
+<td>Guide / best practice</td>
+<td><code>GBP</code></td>
+<td>How do we usually do this?</td>
+<td>Evolves with the organization's consensus</td>
+</tr>
+<tr>
+<td>Partner integration profile</td>
+<td><code>PIP</code></td>
+<td>Who is this partner, and how do we integrate?</td>
+<td>Updated with the relationship</td>
+</tr>
+<tr>
+<td>Incident report</td>
+<td><code>INCIDENT</code></td>
+<td>What went wrong?</td>
+<td>Frozen once finished, apart from added context</td>
+</tr>
+<tr>
+<td>Product requirement</td>
+<td><code>TICKET</code> / <code>PRD</code></td>
+<td>What is this change supposed to do?</td>
+<td>Frozen; superseded by newer requirements</td>
+</tr>
+<tr>
+<td>Runbook</td>
+<td><code>RB</code></td>
+<td>What do I do right now?</td>
+<td>Must always be correct</td>
+</tr>
+</tbody>
+</table>
+<h2 id="2-general-principles">2. General principles</h2>
+<p><strong>Separate documents by who needs them.</strong> Architecture decisions are usually relevant to the whole organization. Functional specifications and partner integration profiles usually apply to particular teams and products. Guides and best practices matter to an individual engineer's day-to-day work. Runbooks are usually only relevant to those on call. Incident reports and product requirements are usually only relevant to the people who were involved in them.</p>
+<p><strong>Give each category a prefix.</strong> <code>ADR-006</code> tells you what kind of document you are about to open. <code>RFD-006</code> or <code>RFC-006</code> doesn't.</p>
+<p><strong>Number everything.</strong> Numbers make documents easy to reference: "We agreed to this in ADR-010", or "Can you apply GBP-001 to this PR?" They also show the order in which documents were written, which helps when you want to understand how the engineering culture evolved. This is easier to do in a new organization, but an existing team can number its old documents retroactively, by date (or by importance, etc.).</p>
+<p><strong>Different documents age differently.</strong> If you find a product requirement from two years ago that no longer matches reality, that's fine: it is a snapshot of what was intended at the time. If you find a runbook that no longer matches reality, you have a problem. When both live in the same pile, the reader can't tell which pages to trust.</p>
+<p>These are principles, not dogma. What matters is that people can find the documents they need.</p>
+<h2 id="3-the-categories">3. The categories</h2>
+<p>In roughly the order I'd adopt them.</p>
+<h3 id="31-architecture-decisions-adr">3.1. Architecture Decisions (<code>ADR</code>)</h3>
+<p>My site started with only architecture decisions, and if you only adopt one category, it should be this one. It is also the best supported: <a href="https://martinfowler.com/bliki/ArchitectureDecisionRecord.html">Martin Fowler</a> and <a href="https://learn.microsoft.com/en-us/azure/well-architected/architect-role/architecture-decision-record">Microsoft</a> both recommend it, and there is a <a href="https://adr.github.io/">whole organization</a> dedicated to it.</p>
+<p>An ADR records an important, usually org-wide, decision, along with the context and tradeoffs behind it, so that future engineers can understand why it was made.</p>
+<p>Look at the first few in the tree above. ADR-001 is the decision to write architecture decisions. ADR-002 and ADR-005 are the decisions to write functional specifications and guides. The bible documents its own creation. Other examples:</p>
+<ul>
+<li>choosing TypeScript over JavaScript</li>
+<li>choosing AWS for cloud hosting</li>
+<li>migrating from ECS to EKS</li>
+<li>deprecating a service in favor of a new one</li>
+</ul>
+<p>Don't confuse ADRs with functional specifications. An ADR explains <em>why</em> we made a choice, such as building a service at all. A functional specification describes <em>what</em> that service does.</p>
+<h3 id="32-functional-specifications-fs">3.2. Functional Specifications (<code>FS</code>)</h3>
+<p>This may be the category with the longest history. It has a <a href="https://en.wikipedia.org/wiki/Functional_specification">Wikipedia article</a>, and Joel Spolsky wrote a <a href="https://www.joelonsoftware.com/2000/10/02/painless-functional-specifications-part-1-why-bother/">multi-part series</a> on it back in 2000. Even dysfunctional engineering organizations tend to write them, though they may call them something else.</p>
+<p>A functional specification describes what a system should do, including its behavior and constraints. It is the document an engineer reaches for when they need to build the system or fix it. Engineers usually write them, but product managers, designers, or anyone else who understands the system well can too.</p>
+<p>I find this a useful way to think about them: a bug is a difference between the functional specification and what the system actually does. A new feature is a change to the functional specification (also see product requirements below).</p>
+<h3 id="33-guides-and-best-practices-gbp">3.3. Guides and Best Practices (<code>GBP</code>)</h3>
+<p>This will probably be the most debated category in your engineering bible. The PRs that introduce or change a GBP are the ones where I get the most comment threads, because GBPs can veer into very subjective territory. You won't get everyone to agree. What you need is for everyone to be willing to disagree and commit.</p>
+<p>GBPs are not limited to code guidelines. They can also cover things like:</p>
+<ul>
+<li>the pull request process</li>
+<li>what to do in a release freeze</li>
+<li>how to best use AWS SSM Parameter Store</li>
+<li>how to write good database queries</li>
+</ul>
+<h3 id="34-partner-integration-profiles-pip">3.4. Partner Integration Profiles (<code>PIP</code>)</h3>
+<p>I think this category is underutilized, and it is very important if your organization works with external partners. A PIP describes how your system integrates with a partner's, or how a partner integrates with your system. It can also describe the relationship itself: contact information, SLAs, communication protocols, and so on.</p>
+<p>Each partner can have multiple subdirectories, one per integration. For example, if you have a partner called "CallCorp", you might have a PIP for their accounts and another for their webhooks.</p>
+<p>It just so happens that my organization has a numbered list of partners, so we use that number in the PIP's name. If yours doesn't, you can use the partner's name instead, like <code>pip-stripe</code> in the tree above.</p>
+<h3 id="35-incident-reports-incident">3.5. Incident Reports (<code>INCIDENT</code>)</h3>
+<p>Most serious engineering organizations have a process for these, and in some industries they may even be legally required.</p>
+<p>An incident report covers what went wrong, the timeline of events, what was done to fix it, the repercussions, and what can be done to prevent it from happening again. It is usually finished after the incident is resolved and then frozen, though you can still add context that comes to light later. Another word for this is a postmortem, but I prefer "incident report" because you can start writing one before the incident is resolved.</p>
+<p>It might be a good idea to have both a public and a private version of an incident report. The public version can be shared with customers, while the private version can contain sensitive information that should only be shared internally.</p>
+<p>I would also recommend that your static site generator display incident reports in reverse chronological order, separated by year. This makes it easy to find the most recent ones and to see how many incidents happened in a given year.</p>
+<h3 id="36-product-requirements-ticket-prd">3.6. Product Requirements (<code>TICKET</code> / <code>PRD</code>)</h3>
+<p>I almost didn't include this category. To be honest, I haven't had much success with product requirements at work so far, and my thoughts on them are still evolving.</p>
+<p>In my head, every ticket asking for a change or a new feature is a product requirement. The functional specification describes the whole system as it should be today. A product requirement is a <em>delta</em> to an FS, which then requires a PR to the code. Once the change ships, the specification is updated and the requirement becomes history.</p>
+<p>Product requirements are usually written by product managers or designers, separating the technical implementation from the business needs.</p>
+<h3 id="37-runbooks-rb">3.7. Runbooks (<code>RB</code>)</h3>
+<p>A runbook tells the reader what to do in a specific situation, usually a bad one: a service outage, a security incident, a data breach. It is written step by step, for engineers and support staff who may be under a lot of pressure when they open it.</p>
+<p>That is why a runbook must always be correct. When the system changes, the runbook has to change with it.</p>
+<p>Link alerts to their runbooks from your monitoring system, so that the on-call engineer can open it with one click. If you have multiple runbooks for different situations, make sure the alert links to the right one.</p>
+<h2 id="4-how-the-categories-work-together">4. How the categories work together</h2>
+<p>Say your product sends text messages. That one topic would show up in several places:</p>
+<ul>
+<li><strong>ADR-006</strong> explains why we chose Vonage.</li>
+<li><strong>FS-001-03-02</strong> describes how outbound SMS works today.</li>
+<li><strong>A PIP for Vonage</strong> would hold the account contacts, the SLA, and the integration details.</li>
+<li><strong>A runbook</strong> would tell you what to do when texts stop going out.</li>
+</ul>
+<p>You could put all of this on one page called "SMS". But the engineer asking "why Vonage?" and the engineer who is on call at 3am need very different things, and parts of that page would go stale much faster than others.</p>
+<h2 id="5-beyond-engineering">5. Beyond engineering</h2>
+<p>I said this structure could work outside engineering, so let's try it on a sales team. All seven categories carry over:</p>
+<table>
+<thead>
+<tr>
+<th>Type</th>
+<th>What it could look like in a "sales bible"</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Architecture decision</td>
+<td><code>ADR-004</code>: Only sell annual contracts</td>
+</tr>
+<tr>
+<td>Functional specification</td>
+<td><code>FS-001</code>: Our sales pipeline, with each stage and what must be true before a deal moves to the next one</td>
+</tr>
+<tr>
+<td>Guide / best practice</td>
+<td><code>GBP-002</code>: How to run a product demo</td>
+</tr>
+<tr>
+<td>Partner integration profile</td>
+<td><code>PIP-001</code>: A reseller, with their commission, their contacts, and who supports the customers they bring in</td>
+</tr>
+<tr>
+<td>Incident report</td>
+<td><code>INCIDENT-003</code>: How we lost our biggest renewal</td>
+</tr>
+<tr>
+<td>Product requirement</td>
+<td><code>PRD-007</code>: Add a security review stage to the pipeline</td>
+</tr>
+<tr>
+<td>Runbook</td>
+<td><code>RB-001</code>: What to do when a key customer threatens to cancel</td>
+</tr>
+</tbody>
+</table>
+<p>The relationships between the categories carry over too. <code>PRD-007</code> is a delta to <code>FS-001</code>: once the team adopts the new stage, the pipeline document is updated and the requirement becomes history. And when a new salesperson asks why they can't offer a monthly plan, you can send them <code>ADR-004</code>.</p>
+<p>If you want to try it, start the way we did, with a single folder of architecture decisions. Your ADR-001 can be the decision to write them.</p>
+
+
+
+
+
+
+
+  
+  
+
+
+
+
+  
+
+
+
+      
+    </article>
+  </div>
+
+          
+<script>var target=document.getElementById(location.hash.slice(1));target&&target.name&&(target.checked=target.name.startsWith("__tabbed_"))</script>
+        </div>
+        
+      </main>
+      
+        <footer class="md-footer">
+  
+  <div class="md-footer-meta md-typeset">
+    <div class="md-footer-meta__inner md-grid">
+      <div class="md-copyright">
+  
+  
+    Made with
+    <a href="https://squidfunk.github.io/mkdocs-material/" target="_blank" rel="noopener">
+      Material for MkDocs
+    </a>
+  
+</div>
+      
+    </div>
+  </div>
+</footer>
+      
+    </div>
+    <div class="md-dialog" data-md-component="dialog">
+      <div class="md-dialog__inner md-typeset"></div>
+    </div>
+    
+    
+    <script id="__config" type="application/json">{"base": "../../../../..", "features": ["navigation.tabs"], "search": "../../../../../assets/javascripts/workers/search.6ce7567c.min.js", "translations": {"clipboard.copied": "Copied to clipboard", "clipboard.copy": "Copy to clipboard", "search.result.more.one": "1 more on this page", "search.result.more.other": "# more on this page", "search.result.none": "No matching documents", "search.result.one": "1 matching document", "search.result.other": "# matching documents", "search.result.placeholder": "Type to start searching", "search.result.term.missing": "Missing", "select.version": "Select version"}}</script>
+    
+    
+      <script src="../../../../../assets/javascripts/bundle.88dd0f4e.min.js"></script>
+      
+    
+  </body>
+</html>
